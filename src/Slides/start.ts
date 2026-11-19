@@ -19,7 +19,7 @@ export const start = [{
         { Label: "Mikrosłuchawkę", ImageUrl: "ms.jpeg", GoTo: "ms-start" },
         { Label: "Słuchawkę Nano", ImageUrl: "mag1.jpg", GoTo: "magnetic" },
         { Label: "Kamerę \"niewykrywalną\"", ImageUrl: "txbl.jpg", GoTo: "kamera-niewykrywalna" },
-        { Label: "Mikrowyswietlacz", ImageUrl: "md.jpg", GoTo: "mikrowyswietlacz" },
+        { Label: "Mikrowyswietlacz", ImageUrl: "display/md1.jpg", GoTo: "mikrowyswietlacz" },
     ]
 },
 {

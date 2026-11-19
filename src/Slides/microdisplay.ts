@@ -34,7 +34,7 @@ W czasie uruchamiania wyświetlacz pokazuje kolejne sieci z którymi próbuje si
 Jeśli w telefonie dostępna jest opcja \`Wstecznej kompatybilności\` albo \`Pełnej kompatybilności\` należy ją zaznaczyć.  
 Wyświetlacz obsługuje wifi w standardzie 2,4GHz.
 `,
-NextId: "mikrowyswietlacz-praca"
+        NextId: "mikrowyswietlacz-praca"
     },
     {
         Id: "mikrowyswietlacz-praca",
@@ -42,9 +42,10 @@ NextId: "mikrowyswietlacz-praca"
         Content: `### Praca z mikrowyświetlaczem
 
 Kiedy wyświetlacz już się połączy spróbuje od razu pobrać tekst do wyświetlenia z naszego serwera.  
-Swój tekst można wpisać na stronie (display.specteam.pl)[https://display.specteam.pl] podając hasło podane przy odbiorze urządzenia (w SMS lub na stronie zamówienia). 
+Swój tekst można wpisać na stronie [display.specteam.pl](https://display.specteam.pl) podając hasło podane przy odbiorze urządzenia (w SMS lub na stronie zamówienia). 
 Dalsza obsługa sprowadza się tylko do edycji tekstu. Wyświetlacz będzie ją pobierał automatycznie co minutę.
 `,
+        ImageUrl: "display/screen.jpg",
         NextId: "mikrowyswietlacz-przycisk"
     },
     {
