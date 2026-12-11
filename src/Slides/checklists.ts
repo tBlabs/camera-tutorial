@@ -41,7 +41,9 @@ Pełne przygotowanie to gwarancja spokoju. W trakcie egzaminu nie ma miejsca na 
 - [x] Sprawdź jak naładować sprzęt - wszystko jest opisane w tym samouczku
 - [x] *Sprawdzić czy na sali jest zasięg sieci* - idź tam dzień wcześniej i zobacz czy masz łączność
 - [x] Upewnij się czy Twój telefon nie robi dziwnych rzeczy: np. nie ustawia maksymalnej głośności przy każdym nowym połączeniu albo automatycznie nie wyłącza hotspota
+- [x] Połączenie głosowe musisz umieć odebrać i przywrócić w razie jego zerwania - jeśli nie wiesz jak to zrobić - doczytaj instrukcje
 - [x] Upewnij się, że na sali nie będzie zagłuszarek albo skanerów. Jeśli będą - miej plan B
+- [x] Jeśli Twój Operator korzysta z jakiegoś narzędzia AI to zadbaj o to żeby miał dostęp do pełnej wersji, która nie przestanie działać po kilku zapytaniach. Jeśli chcesz dodatkowo załadować jakieś materiały do chata to napisz też do nich prompta, który będzie generował konkretne, krótkie odpowiedzi 
 
 `
     },
@@ -57,8 +59,10 @@ Pełne przygotowanie to gwarancja spokoju. W trakcie egzaminu nie ma miejsca na 
 - [x] Zrób wszystkie aktualizacje systemu za wczasu
 - [x] Miej zapasowy telefon na wypadek jakby Twój się zawiesił albo rozładował
 - [x] Trzymaj ładowarki pod ręką
+- [x] W zapasie potrzebujesz co najmniej 2GB internetu
 - [x] Miej awaryjne łącze internetowe, np w postaci routera z telefonu
 - [x] Warto też mieć kartę SIM innego operatora w razie jakby Twój akurat padł
+- [x] Jeśli korzystacie z chata AI - upewnij się że masz płatną wersję, załadowane materiały dodatkowe i odpowiedni prompt
 
 Podsumowując: Wszystko powinno być zdublowane. Dwa komputery, dwa telefony, w dwóch różnych sieciach. Pracuj z miejsca gdzie jest dobry zasięg. Upewnij się, że wszystko jest naładowane i nie zabraknie Ci internetu.
 `

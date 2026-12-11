@@ -11,11 +11,12 @@ export const phone = [{
 {
     Id: "camera-start",
     Type: "page",
-    Content: `Hotspot jest już gotowy. Te ustawienia wprowadza się tylko raz i nie ma potrzeby ich zmieniać jeśli ta kamera będzie jedyną na sali.
+    Content: `Hotspot jest już gotowy. Te ustawienia wprowadza się tylko raz i nie ma potrzeby ich zmieniać, jeśli ta kamera będzie jedyną na sali. 
     
 Od tej pory wystarczy włączyć hotspot przed uruchomieniem kamery (guzikiem \`Dopuszczaj innych\` i poczekać aż kamera połączy się z hotspotem, dopiero wtedy można wyjść z ekranu hotspota).
     
-Docelowo ustaw hotspot na ten, który otrzymasz w SMS od nas wraz z hasłem do serwisu.  
+Docelowo ustaw hotspot na ten, który otrzymasz w SMS od nas wraz z hasłem do serwisu. Kamera będzie również działać na hotspocie rozruchowym (hotspot1), ale do tego hotspota może się podłączyć więcej urządzeń bez Twojej wiedzy.  
+
 Przykładowa wiadomość wygląda następująco:
 \`\`\`
 🎓 Instrukcja obsługi: 
@@ -34,13 +35,13 @@ Chodzi o ostatnią linijkę z SMSa, czyli:
 - zamień *hotspot1* na nazwę z SMS, czyli jak w przykładzie *TX1234*  
 - zamień *hotspot1password* na *TX1234password*  
 
-Po zmianie tych ustawień warto wyłączyć i włączyć hotspot ponownie.
+Po zmianie tych ustawień warto **wyłączyć i włączyć hotspot ponownie**.
 
 Dzięki temu będziesz mieć pewność, że Twoja kamera łączy się tylko z Twoim telefonem.
 
 ### Co ma zrobić odbiorca?
 
-Nic. Wystarczy, że otworzy link z SMS.  
+Nic. Wystarczy, że otworzy link z SMS (ten z szybkim podglądem lub podglądem na komputerze - te linki prowadzą w to samo miejsce, tylko w tym pierwszym hasło jest już wpisane).  
 Nie musi odpalać hotspota, bluetooth ani niczego innego.
 
 ---

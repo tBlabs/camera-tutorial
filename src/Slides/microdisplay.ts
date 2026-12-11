@@ -21,6 +21,7 @@ Wcześniej warto włączyć hotspot o nazwie i haśle z listy poniżej:
 NAZWA SIECI            | HASŁO
 ---------------------- | ----------------------
 hotspot1               | hotspot1password
+hotspot0               | hotspot0password
 Orange Free Wifi 5G    | superstrongpassword
 Sala wykladowa C14-F   | superstrongpassword
 VP3C4F44Y-MP9          | superstrongpassword
